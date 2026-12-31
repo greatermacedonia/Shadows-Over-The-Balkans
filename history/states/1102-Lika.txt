@@ -1,0 +1,22 @@
+state={
+	id=1102
+	name="STATE_1102"
+	history = {
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { #gospic
+			6611 1
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+	}
+	provinces={
+		591 3601 6611 13252 
+	}
+	manpower=200340
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category = rural
+}

@@ -1,0 +1,101 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_focus_MAC_macedonian_matters"
+		texturefile = "gfx/interface/goals/focus_MAC_macedonian_matters.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_preparing_elections"
+		texturefile = "gfx/interface/goals/focus_MAC_preparing_elections.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_election_winner"
+		texturefile = "gfx/interface/goals/focus_MAC_election_winner.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_republican_victory"
+		texturefile = "gfx/interface/goals/focus_MAC_republican_victory.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_abre_makedonce"
+		texturefile = "gfx/interface/goals/focus_MAC_abre_makedonce.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_macedonian_economic_miracle"
+		texturefile = "gfx/interface/goals/focus_MAC_macedonian_economic_miracle.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_pirin_negotiations"
+		texturefile = "gfx/interface/goals/focus_MAC_pirin_negotiations.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_pirin_referendum"
+		texturefile = "gfx/interface/goals/focus_MAC_pirin_referendum.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_pirin_unification"
+		texturefile = "gfx/interface/goals/focus_MAC_pirin_unification.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_expand_the_line"
+		texturefile = "gfx/interface/goals/focus_MAC_expand_the_line.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_bistrica_flows_again"
+		texturefile = "gfx/interface/goals/focus_MAC_bistrica_flows_again.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_connecting_the_cities"
+		texturefile = "gfx/interface/goals/focus_MAC_connecting_the_cities.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_diplomacy_west"
+		texturefile = "gfx/interface/goals/focus_MAC_diplomacy_west.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_eng_fra_cooperation"
+		texturefile = "gfx/interface/goals/focus_MAC_eng_fra_cooperation.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_macedonia_in_the_allies"
+		texturefile = "gfx/interface/goals/focus_MAC_macedonia_in_the_allies.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_every_macedonian_in_the_fight"
+		texturefile = "gfx/interface/goals/focus_MAC_every_macedonian_in_the_fight.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_fanatical_resistance"
+		texturefile = "gfx/interface/goals/focus_MAC_fanatical_resistance.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_the_battle_for_macedonia"
+		texturefile = "gfx/interface/goals/focus_MAC_the_battle_for_macedonia.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_new_sun_of_liberty"
+		texturefile = "gfx/interface/goals/focus_MAC_new_sun_of_liberty.dds"
+	}
+
+	spriteType = {
+		name = "GFX_focus_MAC_republican_tradition"
+		texturefile = "gfx/interface/goals/focus_MAC_republican_tradition.dds"
+	}
+}

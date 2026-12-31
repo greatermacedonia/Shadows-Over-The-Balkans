@@ -1,0 +1,24 @@
+state={
+	id=1094
+	name="STATE_1094"
+
+	history = {
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = { #Uzice
+			 3984 1 
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SER
+	}
+
+	provinces={
+		3939 3956 3984 6970 
+	}
+	manpower= 361332
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category= town
+}

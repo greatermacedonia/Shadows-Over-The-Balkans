@@ -188,13 +188,13 @@
  STATE_100: "Iceland"
  STATE_101: "Greenland"
  STATE_102: "North Slovenia"
- STATE_103: "Dalmatia"
- STATE_104: "Bosnia"
+ #
+ #
  STATE_105: "Montenegro"
- STATE_106: "Macedonia"
- STATE_107: "Serbia"
- STATE_108: "Morava"
- STATE_109: "Croatia"
+ #
+ #
+ #
+ #
  STATE_110: "Oslofjord"
  STATE_111: "Uusimaa"
  SWE_STATE_111: "Nyland"
@@ -885,7 +885,7 @@
  FRA_STATE_728: "Kouang-Tchéou-Wan"
  STATE_729: "Macau"
  STATE_730: "St Pierre and Miquelon"
- STATE_731: "Central Macedonia"
+ #
  STATE_732: "Pamir"
  STATE_733: "Andaman"
  STATE_733_shaheed: "Shaheed"
@@ -1165,9 +1165,9 @@
  STATE_967: "Amazon" # impassables
  STATE_968: "Amazon" # impassables
  STATE_969: "Rio Branco"
- STATE_970: "Debar"
- ALB_STATE_970: "Dibër"
- TUR_STATE_970: "Debre"
+ #
+ #
+ #
  STATE_971: "Northern Dobruja"
  STATE_972: "South Sudetenland"
  GER_STATE_972: "Böhmerwaldgau"
@@ -1311,14 +1311,50 @@
  STATE_1079: "Auckland"
  STATE_1080: "Marlborough"
  STATE_1081: "Otago"
-#
-#
-#
- STATE_1082: "Pirin"
- STATE_1083: "Eastern Aegean"
- STATE_1084: "Eastern Vardar"
- STATE_1085: "Western Aegean"
- STATE_1086: "Upper Bistrica"
- STATE_1087: "Pogradec"
- STATE_1088: "Rhodopes"
- STATE_1089: "Eastern Rumelia"
+
+
+
+#Sotb
+#Macedonia Sotb
+STATE_106: "Western Vardar"
+STATE_731: "Central Aegean"
+STATE_970: "Polog"
+STATE_1082: "Pirin"
+STATE_1083: "Eastern Vardar"
+STATE_1084: "Eastern Aegean"
+STATE_1085: "Western Aegean"
+STATE_1086: "Upper Bistrica"
+STATE_1087: "Pogradec"
+
+#Thrace Sotb
+STATE_1089: "Rhodopes"
+
+#Greece Sotb
+STATE_1088: "Thessaly"
+
+#Bulgaria Sotb
+STATE_1090: "Varna"
+
+#Bosnia Sotb
+STATE_104: "Central Bosnia"
+STATE_1097: "Bosnian Kraijna"
+STATE_1098: "Posavina"
+STATE_1099: "Podrinje"
+STATE_1100: "Tropolje"
+
+#Serbia Sotb
+STATE_107: "Belgrade"
+STATE_108: "Eastern Morava"
+STATE_1091: "Northern Sandžak"
+STATE_1092: "Southern Sandžak"
+STATE_1093: "Northern Kosovo"
+STATE_1094: "Western Morava"
+STATE_1095: "Srem"
+STATE_1096: "Baranja"
+
+#Croatia Sotb
+STATE_109: "Zagreb"
+STATE_103: "Dalmatia"
+STATE_1101: "Slavonia"
+STATE_1102: "Lika"
+STATE_1103: "Dubrovnik"

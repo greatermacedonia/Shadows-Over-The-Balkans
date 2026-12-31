@@ -1,0 +1,15 @@
+animation = {
+	name = "MAC_tank_sarissa_turret_idle_animation"
+	file = "MAC_tank_sarissa_turret_idle.anim"
+}
+
+animation = {
+	name = "MAC_tank_sarissa_turret_move_animation"
+	file = "MAC_tank_sarissa_turret_move.anim"
+}
+
+animation = {
+	name = "MAC_tank_sarissa_turret_attack_animation"
+	file = "MAC_tank_sarissa_turret_attack.anim"
+}
+

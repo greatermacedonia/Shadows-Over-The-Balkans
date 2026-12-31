@@ -1,0 +1,27 @@
+state={
+	id=1097
+	name="STATE_1097"
+	history={
+		victory_points = { #Banja Luka
+			9588 5 
+		}
+		victory_points = { #Bihać
+			6614 2 
+		}
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+	}
+	provinces={
+		3985 6614 6619 6983 9586 9588 
+	}
+	manpower=763993
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category = large_town
+}

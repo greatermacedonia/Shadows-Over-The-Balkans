@@ -1,15 +1,14 @@
 state={
 	id=1087
 	name="STATE_1087"
-
 		history = {
-		owner = ALB
 		buildings = {
 			infrastructure = 1
 		}
 		victory_points = { #Pogradec
 			13235 1
 		}
+		owner = ALB
 		add_core_of = MAC
 		add_claim_by = ALB
 	}

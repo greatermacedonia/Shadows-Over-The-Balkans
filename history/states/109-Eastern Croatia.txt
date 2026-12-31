@@ -1,0 +1,28 @@
+state={
+	id=109
+	name="STATE_109" # Croatia
+	resources = {
+		coal = 1 #initial distribution
+	}
+	history={
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+		}
+		victory_points = { #Zagreb
+			11581 10 
+		}
+		victory_points = { #Karlovac
+			3592 2 
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+	}
+	provinces={
+		624 3592 3596 9611 11581 11594 
+	}
+	manpower = 1624403
+	state_category = large_town
+	local_supplies=0.0 
+}

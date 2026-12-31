@@ -187,8 +187,8 @@ SAM = "countries/Samoa.txt"
 HAW = "countries/Hawaii.txt"
 SLV = "countries/Slovenia.txt"
 BOS = "countries/Bosnia.txt"
-HRZ = "countries/Herzegovina.txt"
-MAC = "countries/Macedonia.txt" #Macedonia state.
+#
+#
 NIR = "countries/Northern Ireland.txt"
 BAY = "countries/Bavaria.txt"
 MEK = "countries/Mecklenburg.txt"
@@ -384,6 +384,20 @@ VAN = "countries/Vanuatu.txt"
 CPS = "countries/Champasak.txt"
 
 
-#SotB countries
+
+# SOTB
+MAC = "countries/Macedonia.txt"
 THR = "countries/Thrace.txt"
-ERM = "countries/Eastern Rumelia.txt"
+DAL = "countries/Dalmatia.txt"
+SLA = "countries/Slavonia.txt"
+ERM = "countries/Rumelia.txt"
+EPR = "countries/Epirus.txt"
+THE = "countries/Thessaly.txt"
+PEL = "countries/Peloponnese.txt"
+ATH = "countries/Attica.txt"
+CRE = "countries/Crete.txt"
+SAN = "countries/Sandzhak.txt"
+VOJ = "countries/Vojvodina.txt"
+HRZ = "countries/Herzegovina.txt"
+ARO = "countries/Aromania.txt"
+PRN = "countries/Pirin.txt"

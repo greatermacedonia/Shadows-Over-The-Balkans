@@ -1,15 +1,18 @@
 state={
 	id=1085
 	name="STATE_1085"
-
 		history={
-		owner = MAC
 		victory_points = { #Ber
 			936 2 
 		}
+		victory_points = { #Lerin
+			9837 1  
+		}
 		buildings = {
 			infrastructure = 1
+			industrial_complex = 1
 		}
+		owner = MAC
 		add_core_of = MAC
 		add_claim_by = GRE
 
@@ -17,8 +20,8 @@ state={
 	provinces={
 		936 966 3844 9837 10163 
 	}
-	manpower=450789
+	manpower=550789
 	buildings_max_level_factor=1
-	state_category=rural
+	state_category=town
 	local_supplies=0
 }

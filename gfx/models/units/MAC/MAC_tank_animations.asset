@@ -1,0 +1,44 @@
+animation = {
+	name = "MAC_tank_aegis_idle_animation"
+	file = "MAC_tank_aegis_idle.anim"
+}
+
+animation = {
+	name = "MAC_tank_aegis_move_animation"
+	file = "MAC_tank_aegis_move.anim"
+}
+
+animation = {
+	name = "MAC_tank_aegis_attack_animation"
+	file = "MAC_tank_aegis_attack.anim"
+}
+
+animation = {
+	name = "MAC_tank_wedge5a_idle_animation"
+	file = "MAC_tank_wedge5a_idle.anim"
+}
+
+animation = {
+	name = "MAC_tank_wedge5a_move_animation"
+	file = "MAC_tank_wedge5a_move.anim"
+}
+
+animation = {
+	name = "MAC_tank_wedge5a_attack_animation"
+	file = "MAC_tank_wedge5a_attack.anim"
+}
+
+animation = {
+	name = "MAC_tank_sarissa_idle_animation"
+	file = "MAC_tank_sarissa_idle.anim"
+}
+
+animation = {
+	name = "MAC_tank_sarissa_move_animation"
+	file = "MAC_tank_sarissa_move.anim"
+}
+
+animation = {
+	name = "MAC_tank_sarissa_attack_animation"
+	file = "MAC_tank_sarissa_attack.anim"
+}

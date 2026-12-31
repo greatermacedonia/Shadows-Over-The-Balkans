@@ -1,0 +1,27 @@
+state={
+	id=1101
+	name="STATE_1101"
+	history = {
+		victory_points {
+			6647 3 #Osijek
+		}
+		victory_points {
+			9595 1 #Slavonski Brod
+		}
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = CRO
+		add_core_of = SLA
+	}
+	provinces={
+		3627 6647 9595 
+	}
+	manpower=850332
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category = rural
+}

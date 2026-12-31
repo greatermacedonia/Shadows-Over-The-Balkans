@@ -1,0 +1,400 @@
+# Macedonian tank icons and models. Icons in a pool are listed lowest priority first.
+MAC = {
+	light_tank_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t1a_medium
+				GFX_MAC_tank_aegis_medium
+			}
+			models = {
+				MAC_light_armor_entity
+			}
+		}
+	}
+
+	light_tank_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t1a_medium
+			}
+		}
+	}
+
+	light_tank_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t1a_medium
+			}
+		}
+	}
+
+	light_tank_chassis_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aegis_medium
+			}
+		}
+	}
+
+	light_tank_equipment_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aegis_medium
+			}
+		}
+	}
+
+	light_tank_chassis_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aegis_medium
+			}
+		}
+	}
+
+	light_tank_equipment_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aegis_medium
+			}
+		}
+	}
+
+	light_tank_destroyer_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3b_medium
+			}
+			models = {
+				MAC_light_armor_entity
+			}
+		}
+	}
+
+	light_tank_artillery_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3c_medium
+			}
+			models = {
+				MAC_light_armor_entity
+			}
+		}
+	}
+
+	medium_tank_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t2b_medium
+				GFX_MAC_tank_wedge_medium
+			}
+			models = {
+				MAC_medium_armor_entity
+			}
+		}
+	}
+
+	medium_tank_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t2b_medium
+			}
+		}
+	}
+
+	medium_tank_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t2b_medium
+			}
+		}
+	}
+
+	medium_tank_chassis_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_wedge_medium
+			}
+		}
+	}
+
+	medium_tank_equipment_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_wedge_medium
+			}
+		}
+	}
+
+	medium_tank_chassis_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_wedge_medium
+			}
+		}
+	}
+
+	medium_tank_equipment_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_wedge_medium
+			}
+		}
+	}
+
+	medium_tank_destroyer_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3b_medium
+			}
+			models = {
+				MAC_medium_armor_entity
+			}
+		}
+	}
+
+	medium_tank_artillery_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3c_medium
+			}
+			models = {
+				MAC_medium_armor_entity
+			}
+		}
+	}
+
+	heavy_tank_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3a_medium
+				GFX_MAC_tank_t3b_medium
+				GFX_MAC_tank_sarissa_medium
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	heavy_tank_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3b_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	heavy_tank_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3b_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	heavy_tank_chassis_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	heavy_tank_equipment_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	heavy_tank_chassis_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	heavy_tank_equipment_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	heavy_tank_destroyer_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_medium
+				GFX_MAC_tank_t3b_medium
+			}
+			models = {
+				MAC_heavy_armor_entity
+			}
+		}
+	}
+
+	heavy_tank_artillery_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3c_medium
+			}
+			models = {
+				MAC_heavy_armor_entity
+			}
+		}
+	}
+
+	super_heavy_tank_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	super_heavy_tank_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	super_heavy_tank_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_sarissa_turret_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+
+	super_heavy_tank_destroyer_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3b_medium
+			}
+			models = {
+				MAC_heavy_armor_entity
+			}
+		}
+	}
+
+	super_heavy_tank_artillery_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3c_medium
+			}
+			models = {
+				MAC_heavy_armor_entity
+			}
+		}
+	}
+
+	modern_tank_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_wedge_medium
+			}
+			models = {
+				MAC_medium_armor_entity
+			}
+		}
+	}
+
+	modern_tank_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_wedge_medium
+			}
+		}
+	}
+
+	modern_tank_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_wedge_medium
+			}
+		}
+	}
+
+	modern_tank_destroyer_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3b_medium
+			}
+			models = {
+				MAC_medium_armor_entity
+			}
+		}
+	}
+
+	modern_tank_artillery_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_t3c_medium
+			}
+			models = {
+				MAC_medium_armor_entity
+			}
+		}
+	}
+
+	light_tank_chassis_0 = {
+		pool = {
+			icons = {
+				GFX_generic_gw_light_tank_medium
+			}
+		}
+	}
+
+	medium_tank_chassis_0 = {
+		pool = {
+			icons = {
+				GFX_generic_gw_medium_tank_medium
+			}
+		}
+	}
+
+	heavy_tank_chassis_0 = {
+		pool = {
+			icons = {
+				GFX_generic_gw_heavy_tank_medium
+			}
+			models = {
+				MAC_heavy_armor_turret_entity
+			}
+		}
+	}
+}

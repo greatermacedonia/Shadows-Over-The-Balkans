@@ -1,0 +1,24 @@
+state={
+	id=1091
+	name="STATE_1091"
+
+	history = {
+		buildings = {
+			infrastructure = 2
+		}
+		victory_points = {
+			13415 1 # Novi Pazar
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SER
+	}
+
+	provinces={
+		3922 13415 
+	}
+	manpower=137443
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category=rural
+}

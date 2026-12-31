@@ -1,0 +1,26 @@
+state={
+	id=1088
+	name="STATE_1088"
+
+	resources={
+		steel=1
+		chromium=2
+	}
+
+	history={
+		owner = GRE
+		add_core_of = GRE
+		add_core_of = THE
+
+		victory_points = {
+			3973 3 # Larissa
+		}
+	}
+	provinces={
+		863 3864 3973 6930 11786 
+	}
+	manpower=751330
+	state_category=town
+	buildings_max_level_factor=1
+	local_supplies=0
+}

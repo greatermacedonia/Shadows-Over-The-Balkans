@@ -1,0 +1,15 @@
+animation = {
+	name = "MAC_tank_flame_medium_idle_animation"
+	file = "MAC_tank_flame_medium_idle.anim"
+}
+
+animation = {
+	name = "MAC_tank_flame_medium_move_animation"
+	file = "MAC_tank_flame_medium_move.anim"
+}
+
+animation = {
+	name = "MAC_tank_flame_medium_attack_animation"
+	file = "MAC_tank_flame_medium_attack.anim"
+}
+

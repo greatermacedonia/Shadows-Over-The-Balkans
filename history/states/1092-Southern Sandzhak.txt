@@ -1,0 +1,21 @@
+state={
+	id=1092
+	name="STATE_1092"
+
+	history = {
+		buildings = {
+			infrastructure = 1
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = MNT
+	}
+
+	provinces={
+		937 6913 
+	}
+	manpower=124500
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category=rural
+}

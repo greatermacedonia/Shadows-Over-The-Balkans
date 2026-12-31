@@ -1,0 +1,28 @@
+state={
+	id=103
+	name="STATE_103" # Dalmatia
+	history={
+		owner = YUG
+		victory_points = { #Split
+			3924 3
+		}
+		buildings = {
+			infrastructure = 3
+			dockyard = 1
+			industrial_complex = 2
+			3924 = {
+				naval_base = 3
+			}
+		}
+		add_core_of = YUG
+		#add_claim_by = ITA #added by focus
+		add_core_of = CRO
+		add_core_of = DAL
+	}
+	provinces={
+		984 3924 3974 11816 11901 
+	}
+	state_category = large_town
+	local_supplies=4.0 
+	manpower = 650323
+}

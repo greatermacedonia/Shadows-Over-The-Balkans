@@ -1,0 +1,11 @@
+objectTypes = {
+	pdxmesh = {
+		name = "MAC_tank_flame_medium_mesh"
+		file = "gfx/models/units/MAC/MAC_tank_flame_medium.mesh"
+
+		animation = { id = "attack"			type = "MAC_tank_flame_medium_attack_animation" }
+		animation = { id = "idle"			type = "MAC_tank_flame_medium_idle_animation" }
+		animation = { id = "move"			type = "MAC_tank_flame_medium_move_animation" }
+		scale = 0.6
+	}
+}

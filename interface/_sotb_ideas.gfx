@@ -1,0 +1,10 @@
+spriteTypes={
+	spriteType={
+		name="GFX_idea_ilinden_uprising"
+		texturefile="gfx/interface/ideas/idea_ilinden_uprising.dds"
+	}
+	spriteType={
+		name="GFX_idea_great_war_victor"
+		texturefile="gfx/interface/ideas/idea_great_war_victor.dds"
+	}
+}

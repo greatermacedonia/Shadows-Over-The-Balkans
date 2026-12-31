@@ -1,0 +1,32 @@
+state={
+	id=1083
+	name="STATE_1083" # Eastern Vardar
+	history = {
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			air_base = 2
+
+		}
+		victory_points = { #Stip
+			13414 2 
+		}
+		victory_points = { #Strumica
+			6886 2 
+		}
+		owner = MAC
+		add_core_of = MAC
+		add_claim_by = BUL
+	}
+	resources={
+		chromium=25
+		aluminium=5
+	}
+	provinces={
+		907 3833 6886 13414
+	}
+	manpower=520789
+	buildings_max_level_factor=1
+        state_category=town
+	local_supplies=0
+}

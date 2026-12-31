@@ -1,0 +1,15 @@
+animation = {
+	name = "MAC_car_ha_idle_animation"
+	file = "MAC_car_ha_idle.anim"
+}
+
+animation = {
+	name = "MAC_car_ha_move_animation"
+	file = "MAC_car_ha_move.anim"
+}
+
+animation = {
+	name = "MAC_car_ha_attack_animation"
+	file = "MAC_car_ha_attack.anim"
+}
+

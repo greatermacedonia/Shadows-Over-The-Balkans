@@ -2,20 +2,16 @@
 state={
 	id=184
 	name="STATE_184"
-	manpower = 382500
-
-	state_category = rural
-
 	history={
 		victory_points = {
 			11905 1 
 		}
-		owner = GRE
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
 
 		}
+		owner = GRE
 		add_core_of = THR
 		add_core_of = GRE
 		add_claim_by = BUL
@@ -24,6 +20,7 @@ state={
 	provinces={
 		11774 11905 
 	}
-
+	manpower = 382500
 	local_supplies=9.0 
+	state_category = rural
 }

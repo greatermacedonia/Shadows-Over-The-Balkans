@@ -3,25 +3,24 @@ state={
 	name="STATE_1082"
 
 	history = {
-		owner = BUL
+		
 		buildings = {
 			infrastructure = 2
 			industrial_complex = 1
-			air_base = 2
-
 		}
 		victory_points = { #Gorna Dzhumaja
 			6857 2 
 		}
+		owner = BUL
 		add_core_of = MAC
 		add_claim_by = BUL
 	}
 	provinces={
 		6857 9818 
 	}
-	manpower=280654
+	manpower=320654
 	buildings_max_level_factor=1
-	state_category = rural
+	state_category = town
 
 	local_supplies=0
 	

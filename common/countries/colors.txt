@@ -1,16 +1,79 @@
 #reload countrycolors
-
 MAC = {
-	color = rgb { 150 0 0 }
+	color = rgb { 150 -20 -60 }   #140,12,17
 	color_ui = rgb { 150 0 0 }
 }
 THR = {
 	color = rgb { 64 93 170 }
 	color_ui = rgb { 64 93 170 }
 }
+SLA = {
+	color = rgb { 0 148 255 }
+	color_ui = rgb { 0 148 255 }
+}
+DAL = {
+	color = rgb { 255 216 0 }
+	color_ui = rgb { 224 187 0 }
+}
 ERM = {
-	color = rgb { 85 170 170 }
-	color_ui = rgb { 85 170 170 }
+	color = rgb { 254 165 3 }
+	color_ui = rgb { 255 215 124 }
+}
+BOS = {
+	color = rgb { 116 194 86 } 
+	color_ui = rgb { 116 194 86 }
+}
+CRO = {
+	color = rgb { 181 63 165 }       
+	color_ui = rgb { 181 63 165 }
+}
+SER = {
+	color = rgb { 16 77 137 } 
+	color_ui = rgb { 16 77 137 }
+}
+MNT = {
+	color = rgb { 70 100 130 } 
+	color_ui = rgb { 91 112 135 }
+}
+EPR = {
+	color = rgb { 233  211 90 } 
+	color_ui = rgb { 233  211 90 }
+}
+CRE = {
+	color = rgb { 71  124  165 } 
+	color_ui = rgb { 71  124  165 }
+}
+ATH = {
+	color = rgb { 0  100  220 } 
+	color_ui = rgb { 0  100  220 }
+}
+THE = {
+	color = rgb { 178  220  255 } 
+	color_ui = rgb { 178  220  255 }
+}
+PEL = {
+	color = rgb { 184 97 37 } 
+	color_ui = rgb { 184 97 37 }
+}
+SAN = {
+	color = rgb { 0 148 57 } 
+	color_ui = rgb { 0 148 57 }
+}
+VOJ = {
+	color = rgb { 45 51 201 } #79 79 160
+	color_ui = rgb { 45 51 201 }
+}
+HRZ = {
+	color = rgb { 255 140 50 } 
+	color_ui = rgb { 255 140 0 }
+}
+ARO = {
+	color = rgb { 42 196 106 } 
+	color_ui = rgb { 72 155 0 }
+}
+PRN = {
+	color = rgb { 255 0 0 } 
+	color_ui = rgb { 255 0 0 }
 }
 
 
@@ -317,11 +380,6 @@ RAJ = {
 	color_ui = rgb { 226  135  40 }
 }
 
-CRO = {
-	color = rgb { 230  70  180 }
-	color_ui = rgb { 230 255 122 }
-}
-
 PRC = {
 	color = rgb { 245 12 55 }
 	color_ui = rgb { 178 34 60 }
@@ -370,11 +428,6 @@ JOR = {
 SYR = {
 	color = rgb { 100  100  150 }
 	color_ui = rgb { 100  100  150 }
-}
-
-SER = {
-	color = rgb { 160 110 110 }
-	color_ui = rgb { 160 110 110 }
 }
 
 ICE = {
@@ -455,11 +508,6 @@ CAM = {
 MAL = {
 	color = rgb { 197  96  100 }
 	color_ui = rgb { 213  169  121 }
-}
-
-MNT = {
-	color = rgb { 77  90  105 }
-	color_ui = rgb { 77  90  105 }
 }
 
 BLR = {

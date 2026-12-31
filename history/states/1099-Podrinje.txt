@@ -1,0 +1,22 @@
+state={
+	id=1099
+	name="STATE_1099"
+	history={
+		victory_points = { #Višegrad
+			982 1 
+		}
+		buildings = {
+			infrastructure = 1
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+	}
+	provinces={
+		982 11741 
+	}
+	manpower=180332
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category = rural
+}

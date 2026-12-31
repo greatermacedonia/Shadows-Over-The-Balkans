@@ -1,0 +1,12 @@
+objectTypes = {
+
+		pdxmesh = {
+		name = "MAC_car_ha_mesh"
+		file = "gfx/models/units/MAC/MAC_car_ha.mesh"
+		
+		animation = { id = "idle"			type = "MAC_car_ha_idle_animation" }
+		animation = { id = "move"			type = "MAC_car_ha_move_animation" }
+		animation = { id = "attack"			type = "MAC_car_ha_attack_animation" }
+	}
+
+}

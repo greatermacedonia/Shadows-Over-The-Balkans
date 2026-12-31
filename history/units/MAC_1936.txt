@@ -1,5 +1,5 @@
 division_template = {
-	name = "Peshadiska Divizija"
+	name = "Pešadijska Divizija"
 
 	regiments = {
 		infantry = { x = 0 y = 0 }
@@ -19,17 +19,26 @@ division_template = {
 }
 
 division_template = {
-	name = "Planinska Brigada"
+	name = "Planinska Divizija" 				
 
 	regiments = {
 		mountaineers = { x = 0 y = 0 }
 		mountaineers = { x = 0 y = 1 }
 		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+		mountaineers = { x = 2 y = 0 }
+		mountaineers = { x = 2 y = 1 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
 	}
 }
 
 division_template = {
-	name = "Konjicka Divizija"
+	name = "Konjanička Divizija" 			
 
 	regiments = {
 		cavalry = { x = 0 y = 0 }
@@ -43,76 +52,51 @@ division_template = {
 
 
 units = {
-
 	division = {
-		name = "1. Peshadiska Divizija - Solunska"
-		location = 895
-		division_template = "Peshadiska Divizija"
-		start_experience_factor = 0.3
-		start_equipment_factor = 0.7
+		name = "1. Pešadijska Divizija"
+		location = 11818
+		division_template = "Pešadijska Divizija"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
 	}
 
 	division = {
-		name = "2. Peshadiska Divizija - Vardarska"
-		location = 974
-		division_template = "Peshadiska Divizija"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.6
+		name = "2. Pešadijska Divizija"
+		location = 3882
+		division_template = "Pešadijska Divizija"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
 	}
 
 	division = {
-		name = "3. Peshadiska Divizija - Bitolska"
-		location = 833
-		division_template = "Peshadiska Divizija"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.6
-	}
-
-	division = {
-		name = "4. Peshadiska Divizija - Pirinska"
-		location = 6886
-		division_template = "Peshadiska Divizija"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.5
-	}
-
-	division = {
-		name = "5. Peshadiska Divizija - Bregalnicka"
-		location = 13414
-		division_template = "Peshadiska Divizija"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.5
-	}
-
-	division = {
-		name = "6. Peshadiska Divizija - Ohridska"
-		location = 3865
-		division_template = "Peshadiska Divizija"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.5
-	}
-
-	division = {
-		name = "1. Planinska Brigada - Korabska"
-		location = 867
-		division_template = "Planinska Brigada"
-		start_experience_factor = 0.3
-		start_equipment_factor = 0.7
-	}
-
-	division = {
-		name = "2. Planinska Brigada - Belasicka"
+		name = "3. Pešadijska Divizija"
 		location = 9930
-		division_template = "Planinska Brigada"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.6
+		division_template = "Pešadijska Divizija"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.8
 	}
 
 	division = {
-		name = "1. Konjicka Divizija - Egejska"
-		location = 3844
-		division_template = "Konjicka Divizija"
-		start_experience_factor = 0.2
-		start_equipment_factor = 0.5
+		name = "1. Planinska Divizija"
+		location = 974
+		division_template = "Planinska Divizija"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+
+	division = {
+		name = "2. Planinska Divizija"
+		location = 6886
+		division_template = "Planinska Divizija"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1
+	}
+
+	division = {
+		name = "1. Konjanička Divizija"
+		location = 6990
+		division_template = "Konjanička Divizija"
+		start_experience_factor = 0.1
+		start_equipment_factor = 0.7
 	}
 }

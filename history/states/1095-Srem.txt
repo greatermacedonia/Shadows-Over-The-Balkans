@@ -1,0 +1,21 @@
+state={
+	id=1095
+	name="STATE_1095"
+
+	history = {
+		buildings = {
+			infrastructure = 2
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SER
+	}
+
+	provinces={
+		11577 11580
+	}
+	manpower= 461332
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category=town
+}

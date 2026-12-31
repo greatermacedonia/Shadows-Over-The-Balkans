@@ -1,0 +1,11 @@
+spriteTypes={
+	spriteType={
+		name="GFX_portrait_MAC_metodija_andonov"
+		texturefile="gfx/leaders/MAC/portrait_MAC_metodija_andonov.dds"
+	}
+
+	spriteType={
+		name="GFX_portrait_MAC_mihajlo_apostolski"
+		texturefile="gfx/leaders/MAC/portrait_MAC_mihajlo_apostolski.dds"
+	}
+}

@@ -1,0 +1,720 @@
+focus_tree = {
+	id = macedonia_focus
+
+	country = {
+		base = 0
+		modifier = {
+			add = 10
+			tag = MAC
+		}
+	}
+	continuous_focus_position = { x = 50 y = 1500 }
+
+	focus = {
+		id = MAC_macedonian_matters
+		icon = GFX_focus_MAC_macedonian_matters
+		x = 5
+		y = 0
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_preparing_elections
+		icon = GFX_focus_MAC_preparing_elections
+		relative_position_id = MAC_macedonian_matters
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_macedonian_matters
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_election_winner
+		icon = GFX_focus_MAC_election_winner
+		relative_position_id = MAC_preparing_elections
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_preparing_elections
+		}
+		cost = 1
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+	focus = {
+		id = MAC_republican_victory
+		icon = GFX_focus_MAC_republican_victory
+		relative_position_id = MAC_election_winner
+		x = 5
+		y = 1
+		prerequisite = {
+			focus = MAC_election_winner
+		}
+		mutually_exclusive = {
+			focus = MAC_federalist_victory
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_federalist_victory
+		icon = GFX_SOV_autonomous_soviet_republics_ccp_2d_sov_compatibility
+		relative_position_id = MAC_election_winner
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = MAC_election_winner
+		}
+		mutually_exclusive = {
+			focus = MAC_republican_victory
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_republican_tradition
+		icon = GFX_focus_MAC_republican_tradition
+		relative_position_id = MAC_republican_victory
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_republican_victory
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_european_affairs
+		icon = GFX_focus_generic_democratic_europe
+		relative_position_id = MAC_republican_tradition
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = MAC_republican_tradition
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_balkan_politics
+		icon = GFX_focus_generic_balkan_diplomacy
+		relative_position_id = MAC_european_affairs
+		x = 3
+		y = 1
+		prerequisite = {
+			focus = MAC_european_affairs
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	
+
+		focus = {
+		id = MAC_negotiations_greece
+		icon = GFX_focus_generic_befriend_greece
+		relative_position_id = MAC_balkan_politics
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_balkan_politics
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_good_bargain
+		icon = GFX_focus_RAJ_seek_allies_with_the_muslim_league
+		relative_position_id = MAC_negotiations_greece
+		y = 1
+		prerequisite = {
+			focus = MAC_negotiations_greece
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_bistrica_flows_again
+		icon = GFX_focus_MAC_bistrica_flows_again
+		relative_position_id = MAC_good_bargain
+		y = 1
+		prerequisite = {
+			focus = MAC_good_bargain
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_bulgarian_problem
+		icon = GFX_focus_BUL_consolidate_the_third_bulgarian_state
+		relative_position_id = MAC_european_affairs
+		x = 7
+		y = 1
+		prerequisite = {
+			focus = MAC_european_affairs
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_pirin_negotiations
+		icon = GFX_focus_MAC_pirin_negotiations
+		relative_position_id = MAC_bulgarian_problem
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_bulgarian_problem
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_pirin_referendum
+		icon = GFX_focus_MAC_pirin_referendum
+		relative_position_id = MAC_pirin_negotiations
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_pirin_negotiations
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_pirin_unification
+		icon = GFX_focus_MAC_pirin_unification
+		relative_position_id = MAC_pirin_referendum
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_pirin_referendum
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+
+		focus = {
+		id = MAC_bul_normalization
+		icon = GFX_focus_generic_befriend_bulgaria
+		relative_position_id = MAC_bulgarian_problem
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = MAC_bulgarian_problem
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_connection_bul
+		icon = GFX_focus_generic_railroad
+		relative_position_id = MAC_bul_normalization
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_bul_normalization
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_just_in_case
+		icon = GFX_focus_generic_mountain_fortification
+		relative_position_id = MAC_bulgarian_problem
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = MAC_bulgarian_problem
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_expanding_the_line
+		icon = GFX_focus_MAC_expand_the_line
+		relative_position_id = MAC_just_in_case
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_just_in_case
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_diplomacy_west
+		icon = GFX_focus_MAC_diplomacy_west
+		relative_position_id = MAC_european_affairs
+		x = 11
+		y = 1
+		prerequisite = {
+			focus = MAC_european_affairs
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_eng_fra_cooperation
+		icon = GFX_focus_MAC_eng_fra_cooperation
+		relative_position_id = MAC_diplomacy_west
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_diplomacy_west
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_fascist_threat
+		icon = GFX_focus_generic_fascist_troops
+		relative_position_id = MAC_eng_fra_cooperation
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_eng_fra_cooperation
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_macedonia_in_the_allies
+		icon = GFX_focus_MAC_macedonia_in_the_allies
+		relative_position_id = MAC_fascist_threat
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_fascist_threat
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_gov_stabilization
+		icon = GFX_focus_generic_improve_the_administration_2
+		relative_position_id = MAC_republican_tradition
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = MAC_republican_tradition
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_further_industrialization
+		icon = GFX_focus_generic_industry_3
+		relative_position_id = MAC_gov_stabilization
+		x = -6
+		y = 1
+		prerequisite = {
+			focus = MAC_gov_stabilization
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_agrarian_subsidies
+		icon = GFX_focus_generic_modernizing_agriculture
+		relative_position_id = MAC_further_industrialization
+		x = 2
+		y = 1
+		prerequisite = {
+			focus = MAC_further_industrialization
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_education_reform
+		icon = GFX_focus_generic_university_1
+		relative_position_id = MAC_further_industrialization
+		x = 1
+		y = 2
+		prerequisite = {
+			focus = MAC_further_industrialization
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_damming_the_rivers
+		icon = GFX_focus_focus_generic_build_dam
+		relative_position_id = MAC_further_industrialization
+		x = -1
+		y = 2
+		prerequisite = {
+			focus = MAC_further_industrialization
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_plentiful_harvests
+		icon = GFX_focus_generic_farmland
+		relative_position_id = MAC_agrarian_subsidies
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = MAC_agrarian_subsidies
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_connecting_the_cities
+		icon = GFX_focus_MAC_connecting_the_cities
+		relative_position_id = MAC_further_industrialization
+		x = 0
+		y = 1
+		prerequisite = {
+			focus = MAC_further_industrialization
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_bolster_mil_industry
+		icon = GFX_goal_generic_construct_mil_factory
+		relative_position_id = MAC_further_industrialization
+		x = -2
+		y = 1
+		prerequisite = {
+			focus = MAC_further_industrialization
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_a_modern_army
+		icon = GFX_focus_generic_tank_assault
+		relative_position_id = MAC_bolster_mil_industry
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = MAC_bolster_mil_industry
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_increased_trade
+		icon = GFX_focus_generic_stockpile_currency
+		relative_position_id = MAC_bolster_mil_industry
+		x = 0
+		y = 2
+		prerequisite = { focus = MAC_a_modern_army focus = MAC_damming_the_rivers }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_maximum_production
+		icon = GFX_focus_generic_tank_assembly
+		relative_position_id = MAC_agrarian_subsidies
+		x = 0
+		y = 2
+		prerequisite = { focus = MAC_education_reform focus = MAC_plentiful_harvests }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_macedonian_economic_miracle
+		icon = GFX_focus_MAC_macedonian_economic_miracle
+		relative_position_id = MAC_further_industrialization
+		x = 0
+		y = 4
+		prerequisite = { focus = MAC_increased_trade }
+		prerequisite = { focus = MAC_maximum_production }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_coming_war
+		icon = GFX_focus_generic_annex_country_2
+		relative_position_id = MAC_republican_tradition
+		x = 0
+		y = 2
+		prerequisite = { focus = MAC_gov_stabilization }
+		prerequisite = { focus = MAC_european_affairs }
+		available = {
+        threat > 0.40
+    	}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+	 	focus = {
+		id = MAC_emergency_government
+		icon = GFX_focus_generic_commission
+		relative_position_id = MAC_coming_war
+		x = -1
+		y = 1
+		prerequisite = {
+			focus = MAC_coming_war
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_military_participation
+		icon = GFX_focus_generic_full_social_mobilization
+		relative_position_id = MAC_coming_war
+		x = 1
+		y = 1
+		prerequisite = {
+			focus = MAC_coming_war
+		}
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_abre_makedonce
+		icon = GFX_focus_MAC_abre_makedonce
+		relative_position_id = MAC_coming_war
+		x = 0
+		y = 2
+		prerequisite = { focus = MAC_emergency_government }
+		prerequisite = { focus = MAC_military_participation }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+
+		focus = {
+		id = MAC_mass_mobilization
+		icon = GFX_focus_generic_army_attack
+		relative_position_id = MAC_abre_makedonce
+		x = 0
+		y = 1
+		prerequisite = { focus = MAC_abre_makedonce }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_mountain_warfare
+		icon = GFX_focus_generic_mountain_troops
+		relative_position_id = MAC_abre_makedonce
+		x = 2
+		y = 1
+		prerequisite = { focus = MAC_abre_makedonce }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_sabotage_operations
+		icon = GFX_focus_generic_provoke_border_clashes
+		relative_position_id = MAC_abre_makedonce
+		x = -2
+		y = 1
+		prerequisite = { focus = MAC_abre_makedonce }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_fanatical_ressistance
+		icon = GFX_focus_MAC_fanatical_resistance
+		relative_position_id = MAC_mass_mobilization
+		x = 1
+		y = 1
+		prerequisite = { focus = MAC_mass_mobilization }
+		prerequisite = { focus = MAC_mountain_warfare }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_every_macedonian_in_the_fight
+		icon = GFX_focus_MAC_every_macedonian_in_the_fight
+		relative_position_id = MAC_mass_mobilization
+		x = -1
+		y = 1
+		prerequisite = { focus = MAC_mass_mobilization }
+		prerequisite = { focus = MAC_sabotage_operations }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_the_battle_for_macedonia
+		icon = GFX_focus_MAC_the_battle_for_macedonia
+		relative_position_id = MAC_mass_mobilization
+		x = 0
+		y = 2
+		prerequisite = { focus = MAC_every_macedonian_in_the_fight }
+		prerequisite = { focus = MAC_fanatical_ressistance }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+
+		focus = {
+		id = MAC_new_sun_of_liberty
+		icon = GFX_focus_MAC_new_sun_of_liberty
+		relative_position_id = MAC_the_battle_for_macedonia
+		x = 0
+		y = 1
+		prerequisite = { focus = MAC_the_battle_for_macedonia }
+		cost = 5
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+}

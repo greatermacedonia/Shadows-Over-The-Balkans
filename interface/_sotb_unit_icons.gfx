@@ -1,0 +1,34 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_MAC_mechanised_infantry_medium"
+		texturefile = "gfx/interface/technologies/MAC_mechanized_ridge_1.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_mechanised_infantry2_medium"
+		texturefile = "gfx/interface/technologies/MAC_mechanized_ridge_2.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_mechanised_infantry3_medium"
+		texturefile = "gfx/interface/technologies/MAC_mechanized_ridge_3.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_basic_train_medium"
+		texturefile = "gfx/interface/technologies/MAC_train_bdz46.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_train_equipment_1_medium"
+		texturefile = "gfx/interface/technologies/MAC_train_bdz46.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_wartime_train_medium"
+		texturefile = "gfx/interface/technologies/MAC_train_bdz46.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_train_equipment_2_medium"
+		texturefile = "gfx/interface/technologies/MAC_train_bdz46.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_advanced_infantry_weapons_medium"
+		texturefile = "gfx/interface/technologies/MAC_zastava_m56.dds"
+	}
+}

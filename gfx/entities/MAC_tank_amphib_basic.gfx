@@ -1,0 +1,11 @@
+objectTypes = {
+	pdxmesh = {
+		name = "MAC_tank_amphib_basic_mesh"
+		file = "gfx/models/units/MAC/MAC_tank_amphib_basic.mesh"
+
+		animation = { id = "attack"			type = "MAC_tank_amphib_basic_attack_animation" }
+		animation = { id = "idle"			type = "MAC_tank_amphib_basic_idle_animation" }
+		animation = { id = "move"			type = "MAC_tank_amphib_basic_move_animation" }
+		scale = 0.7
+	}
+}

@@ -1,0 +1,45 @@
+# Bulgarian class 46 tank locomotive (no tender) with the base game's wagons.
+# train_equipment_3 (armoured) stays with the base game.
+# The file name must sort after generic.txt, which defines the wagons used here.
+
+wagon_data = {
+	entity = MAC_train_bdz46_entity
+	scale = 0.43
+	rotation = 90
+	shift = { 0.0 0.6 0.0 }
+	length = 2.0
+}
+
+MAC = {
+	train_equipment_1 = {
+
+		wagon_0 = MAC_train_bdz46_entity
+		wagon_1 = flat_wagon_entity
+		wagon_2 = wagon_1_entity
+		wagon_last = wagon_2_entity
+
+		wagons = {
+			wagon_1_entity
+			wagon_2_entity
+			flat_wagon_entity
+			tank_wagon_entity
+			tank_wagon_2_entity
+		}
+	}
+
+	train_equipment_2 = {
+
+		wagon_0 = MAC_train_bdz46_entity
+		wagon_1 = flat_wagon_entity
+		wagon_2 = wagon_1_entity
+		wagon_last = wagon_2_entity
+
+		wagons = {
+			wagon_1_entity
+			wagon_2_entity
+			flat_wagon_entity
+			tank_wagon_entity
+			tank_wagon_2_entity
+		}
+	}
+}

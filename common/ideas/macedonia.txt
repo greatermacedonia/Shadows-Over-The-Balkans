@@ -1,0 +1,47 @@
+ideas = {
+	country = {
+		ilinden_uprising = {
+			picture = GFX_idea_ilinden_uprising
+
+			allowed = {
+				original_tag = MAC
+				always = no
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				political_power_gain = 0.10
+			}
+		}
+		great_war_victor = {
+			picture = GFX_idea_great_war_victor
+
+			allowed = {
+				original_tag = MAC
+				always = no
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+			}
+		}
+		solun_trade_port = {
+			picture = generic_sea_focused_navy
+
+			allowed = {
+				original_tag = MAC
+				always = no
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.10
+				trade_opinion_factor = 0.10
+			}
+		}
+	}
+}

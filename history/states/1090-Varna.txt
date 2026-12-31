@@ -1,0 +1,30 @@
+state={
+	id=1090
+	name="STATE_1090"
+	history={
+	
+		victory_points = { #Varna
+			9783 5
+		}
+		victory_points = { #Shumen
+			9769 1
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+			9783 = {
+				naval_base = 3
+			}
+
+		}
+		owner = BUL
+		add_core_of = BUL
+	}
+	provinces={
+		649 9769 9783 
+	}
+	manpower=659100
+	buildings_max_level_factor=1
+	local_supplies=0
+	state_category = town
+}

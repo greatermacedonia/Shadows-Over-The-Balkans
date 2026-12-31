@@ -1,9 +1,7 @@
 state={
 	id=106
-	name="STATE_106"
-
+	name="STATE_106" # Pelagonia-Vardar
 	history = {
-		owner = MAC
 		buildings = {
 			infrastructure = 3
 			arms_factory = 1
@@ -16,9 +14,9 @@ state={
 		}
 
 		victory_points = { #Bitola
-			974 2
+			974 3
 		}
-
+		owner = MAC
 		add_core_of = MAC
 		add_claim_by = BUL
 	}
@@ -29,8 +27,8 @@ state={
 	provinces={
 		974 3865 3882 11856 
 	}
-	manpower=510323
+	manpower=650323
 	buildings_max_level_factor=1
-	state_category=town
+	state_category=city
 	local_supplies=0
 }

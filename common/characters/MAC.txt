@@ -1,174 +1,34 @@
-characters = {
-
-	# ============================================================
-	# STARTING LEADER
-	# ============================================================
-
-	MAC_cento = {
-		name = MAC_cento
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_metodija_cento
+characters={
+	MAC_metodija_andonov={
+		name=MAC_metodija_andonov
+		portraits={
+			civilian={
+				large=GFX_portrait_MAC_metodija_andonov
 			}
 		}
-		country_leader = {
-			ideology = liberalism
-			traits = { interim_president }
-			expire = "1965.1.1"
-			id = -1
+		country_leader={
+			ideology=liberalism
+			traits={}
+			expire="1947.1.1"
+			id= -1
+
 		}
 	}
 
-	# ============================================================
-	# DEMOCRATIC FACTION LEADERS (in-waiting)
-	# ============================================================
-
-	MAC_delchev = {
-		name = MAC_delchev
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_goce_delchev
+	MAC_mihajlo_apostolski={
+		portraits={
+			army={
+				large=GFX_portrait_MAC_mihajlo_apostolski
 			}
 		}
-	}
-
-	MAC_sandanski = {
-		name = MAC_sandanski
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_jane_sandanski
-			}
+		field_marshal={
+			traits={ thorough_planner }
+			skill=3
+			attack_skill=3
+			defense_skill=2
+			planning_skill=2
+			logistics_skill=3
+			legacy_id=-1
 		}
 	}
-
-	MAC_karev = {
-		name = MAC_karev
-		portraits = {
-			civilian = {
-				large = GFX_portrait_europe_generic_land_13
-			}
-		}
-	}
-
-	MAC_vlahov = {
-		name = MAC_vlahov
-		portraits = {
-			civilian = {
-				large = GFX_portrait_europe_generic_land_13
-			}
-		}
-		advisor = {
-			traits = { imro_reformer }
-		}
-	}
-
-	MAC_gjorche_petrov = {
-		name = MAC_gjorche_petrov
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_gjorche_petrov
-			}
-		}
-		advisor = {
-			traits = { imro_progressive }
-		}
-	}
-
-	# ============================================================
-	# NON-ALIGNED FACTION LEADERS (in-waiting)
-	# ============================================================
-
-	MAC_aleksandrov = {
-		name = MAC_aleksandrov
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_todor_aleksandrov
-			}
-		}
-	}
-
-	MAC_archbishop_dositej = {
-		name = MAC_archbishop_dositej
-		portraits = {
-			civilian = {
-				large = GFX_portrait_europe_generic_land_13
-			}
-		}
-	}
-
-	MAC_apostolski = {
-		name = MAC_apostolski
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_mihailo_apostolski
-			}
-		}
-	}
-
-	# ============================================================
-	# COMMUNIST FACTION LEADERS (in-waiting)
-	# ============================================================
-
-	MAC_shatorov = {
-		name = MAC_shatorov
-		portraits = {
-			civilian = {
-				large = GFX_portrait_europe_generic_land_13
-			}
-		}
-	}
-
-	MAC_kolisevski = {
-		name = MAC_kolisevski
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_lazar_kolisevski
-			}
-		}
-	}
-
-	# ============================================================
-	# FASCIST FACTION LEADER (in-waiting)
-	# ============================================================
-
-	MAC_mihailov = {
-		name = MAC_mihailov
-		portraits = {
-			civilian = {
-				large = GFX_portrait_MAC_ivan_mihailov
-			}
-		}
-	}
-
-	# ============================================================
-	# MONARCHIST CANDIDATES (in-waiting)
-	# ============================================================
-
-	MAC_prince_harald = {
-		name = MAC_prince_harald
-		portraits = {
-			civilian = {
-				large = GFX_portrait_europe_generic_land_13
-			}
-		}
-	}
-
-	MAC_peter_ii = {
-		name = MAC_peter_ii
-		portraits = {
-			civilian = {
-				large = GFX_portrait_europe_generic_land_13
-			}
-		}
-	}
-
-	MAC_prince_philipp = {
-		name = MAC_prince_philipp
-		portraits = {
-			civilian = {
-				large = GFX_portrait_europe_generic_land_13
-			}
-		}
-	}
-
 }

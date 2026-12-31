@@ -1,0 +1,11 @@
+objectTypes = {
+	pdxmesh = {
+		name = "MAC_tank_sarissa_turret_mesh"
+		file = "gfx/models/units/MAC/MAC_tank_sarissa_turret.mesh"
+
+		animation = { id = "attack"			type = "MAC_tank_sarissa_turret_attack_animation" }
+		animation = { id = "idle"			type = "MAC_tank_sarissa_turret_idle_animation" }
+		animation = { id = "move"			type = "MAC_tank_sarissa_turret_move_animation" }
+		scale = 0.6
+	}
+}

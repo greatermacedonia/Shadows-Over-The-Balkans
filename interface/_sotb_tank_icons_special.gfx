@@ -1,0 +1,94 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_MAC_basic_light_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_light.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_improved_light_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_light.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_advanced_light_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_light.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_basic_medium_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_improved_medium_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_advanced_medium_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_basic_heavy_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_heavy.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_improved_heavy_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_heavy.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_advanced_heavy_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_heavy.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_modern_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_super_heavy_spaa_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_heavy.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_amphibious_tank_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_amphib_basic.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_amphibious_tank_2_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_amphib_improved.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_amphibious_tank_chassis_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_amphib_basic.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_amphibious_drive_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_amphib_improved.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_aa_light_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_light.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_aa_medium_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_aa_heavy_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_aa_heavy.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_flame_light_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_flame_light.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_flame_medium_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_flame_medium.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_flame_heavy_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_flame_heavy.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_amphib_basic_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_amphib_basic.dds"
+	}
+	spriteType = {
+		name = "GFX_MAC_tank_amphib_improved_medium"
+		texturefile = "gfx/interface/technologies/MAC_tank_amphib_improved.dds"
+	}
+}

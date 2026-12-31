@@ -1,0 +1,33 @@
+objectTypes = {
+
+		pdxmesh = {
+		name = "MAC_tank_aegis_mesh"
+		file = "gfx/models/units/MAC/MAC_tank_aegis.mesh"
+
+		animation = { id = "attack"			type = "MAC_tank_aegis_attack_animation" }
+		animation = { id = "idle"			type = "MAC_tank_aegis_idle_animation" }
+		animation = { id = "move"			type = "MAC_tank_aegis_move_animation" }
+		scale = 0.7
+	}
+
+		pdxmesh = {
+		name = "MAC_tank_wedge5a_mesh"
+		file = "gfx/models/units/MAC/MAC_tank_wedge5a.mesh"
+
+		animation = { id = "attack"			type = "MAC_tank_wedge5a_attack_animation" }
+		animation = { id = "idle"			type = "MAC_tank_wedge5a_idle_animation" }
+		animation = { id = "move"			type = "MAC_tank_wedge5a_move_animation" }
+		scale = 0.6
+	}
+
+		pdxmesh = {
+		name = "MAC_tank_sarissa_mesh"
+		file = "gfx/models/units/MAC/MAC_tank_sarissa.mesh"
+
+		animation = { id = "attack"			type = "MAC_tank_sarissa_attack_animation" }
+		animation = { id = "idle"			type = "MAC_tank_sarissa_idle_animation" }
+		animation = { id = "move"			type = "MAC_tank_sarissa_move_animation" }
+		scale = 0.6
+	}
+
+}

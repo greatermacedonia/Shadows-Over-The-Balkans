@@ -1,0 +1,32 @@
+state={
+	id=104
+	name="STATE_104"
+	resources={
+		aluminium=7 # was: 10
+		coal = 2 # initial distribution
+	}
+	history={
+		victory_points = { #Sarajevo
+			11899 7 
+		}
+		victory_points = { #Zenica
+			11572 2 
+		}
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 2
+			air_base = 2
+		}
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = BOS
+	}
+
+	provinces={
+		6799 9922 11572 11872 11899 
+	}
+	manpower =861200
+	state_category = large_town
+	local_supplies=7.0 
+}

@@ -2,23 +2,21 @@
 state={
 	id=731
 	name="STATE_731"
-
 	history={
-		owner = MAC
 		victory_points = { #Solun
-			11818 7 
+			11818 10 
 		}
 		buildings = {
 			infrastructure = 4
-			industrial_complex = 4
+			industrial_complex = 3
 			arms_factory = 2
 			air_base = 2
 			11818 = {
-				naval_base = 3
+				naval_base = 2
 
 			}
-
 		}
+		owner = MAC
 		add_core_of = MAC
 		add_claim_by = BUL
 		add_claim_by = GRE
@@ -30,7 +28,7 @@ state={
 	provinces={
 		895 3526 3936 11818 
 	}
-	manpower=650895
+	manpower=850895
 	buildings_max_level_factor=1
 	state_category=city
 	local_supplies=0

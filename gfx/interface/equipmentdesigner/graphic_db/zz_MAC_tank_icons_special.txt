@@ -1,0 +1,292 @@
+# Macedonian icons of the anti-air, flamethrower and amphibious tanks; adds to zz_MAC_tank_icons.txt.
+MAC = {
+	light_tank_aa_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_light_medium
+			}
+			models = {
+				MAC_aa_light_entity
+			}
+		}
+	}
+
+	light_tank_aa_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_light_medium
+			}
+			models = {
+				MAC_aa_light_entity
+			}
+		}
+	}
+
+	light_tank_aa_equipment_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_light_medium
+			}
+			models = {
+				MAC_aa_light_entity
+			}
+		}
+	}
+
+	light_tank_aa_equipment_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_light_medium
+			}
+			models = {
+				MAC_aa_light_entity
+			}
+		}
+	}
+
+	medium_tank_aa_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_medium_medium
+			}
+			models = {
+				MAC_aa_medium_entity
+			}
+		}
+	}
+
+	medium_tank_aa_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_medium_medium
+			}
+			models = {
+				MAC_aa_medium_entity
+			}
+		}
+	}
+
+	medium_tank_aa_equipment_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_medium_medium
+			}
+			models = {
+				MAC_aa_medium_entity
+			}
+		}
+	}
+
+	medium_tank_aa_equipment_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_medium_medium
+			}
+			models = {
+				MAC_aa_medium_entity
+			}
+		}
+	}
+
+	heavy_tank_aa_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_heavy_medium
+			}
+			models = {
+				MAC_aa_heavy_entity
+			}
+		}
+	}
+
+	heavy_tank_aa_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_heavy_medium
+			}
+			models = {
+				MAC_aa_heavy_entity
+			}
+		}
+	}
+
+	heavy_tank_aa_equipment_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_heavy_medium
+			}
+			models = {
+				MAC_aa_heavy_entity
+			}
+		}
+	}
+
+	heavy_tank_aa_equipment_3 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_heavy_medium
+			}
+			models = {
+				MAC_aa_heavy_entity
+			}
+		}
+	}
+
+	modern_tank_aa_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_medium_medium
+			}
+			models = {
+				MAC_aa_medium_entity
+			}
+		}
+	}
+
+	modern_tank_aa_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_medium_medium
+			}
+			models = {
+				MAC_aa_medium_entity
+			}
+		}
+	}
+
+	super_heavy_tank_aa_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_heavy_medium
+			}
+			models = {
+				MAC_aa_heavy_entity
+			}
+		}
+	}
+
+	super_heavy_tank_aa_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_aa_heavy_medium
+			}
+			models = {
+				MAC_aa_heavy_entity
+			}
+		}
+	}
+
+	light_tank_flame_chassis = {
+		pool = {
+			weight = 6000
+			icons = {
+				GFX_MAC_tank_flame_light_medium
+			}
+			models = {
+				MAC_flame_light_entity
+			}
+		}
+	}
+
+	medium_tank_flame_chassis = {
+		pool = {
+			weight = 6000
+			icons = {
+				GFX_MAC_tank_flame_medium_medium
+			}
+			models = {
+				MAC_flame_medium_entity
+			}
+		}
+	}
+
+	heavy_tank_flame_chassis = {
+		pool = {
+			weight = 6000
+			icons = {
+				GFX_MAC_tank_flame_heavy_medium
+			}
+			models = {
+				MAC_flame_heavy_entity
+			}
+		}
+	}
+
+	light_tank_amphibious_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_amphib_basic_medium
+			}
+			models = {
+				MAC_amphib_basic_entity
+			}
+		}
+	}
+
+	medium_tank_amphibious_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_amphib_improved_medium
+			}
+			models = {
+				MAC_amphib_improved_entity
+			}
+		}
+	}
+
+	heavy_tank_amphibious_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_amphib_improved_medium
+			}
+			models = {
+				MAC_amphib_improved_entity
+			}
+		}
+	}
+
+	amphibious_tank_chassis = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_amphib_basic_medium
+				GFX_MAC_tank_amphib_improved_medium
+			}
+			models = {
+				MAC_amphib_basic_entity
+			}
+		}
+	}
+
+	amphibious_tank_chassis_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_amphib_basic_medium
+			}
+			models = {
+				MAC_amphib_basic_entity
+			}
+		}
+	}
+
+	amphibious_tank_equipment_1 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_amphib_basic_medium
+			}
+			models = {
+				MAC_amphib_basic_entity
+			}
+		}
+	}
+
+	amphibious_tank_equipment_2 = {
+		pool = {
+			icons = {
+				GFX_MAC_tank_amphib_improved_medium
+			}
+			models = {
+				MAC_amphib_improved_entity
+			}
+		}
+	}
+}
