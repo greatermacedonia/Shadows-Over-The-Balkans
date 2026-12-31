@@ -3,4 +3,4 @@ tags={
 	"Alternative History"
 }
 name="Sotb"
-supported_version="1.19.2.0"
+supported_version="1.20.*"
